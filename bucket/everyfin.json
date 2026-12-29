@@ -1,0 +1,30 @@
+{
+    "version": "0.7.0",
+    "description": "Jellyfin client for films, series, live TV and music",
+    "homepage": "https://everyfin.org/",
+    "license": "MPL-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zackpollard/everyfin/releases/download/v0.7.0/everyfin-0.7.0-windows-x64.zip",
+            "hash": "848bb7f93e501200c036e53d1b2517a76a388d3c6834627c1a3b4bca8f66f8fe"
+        }
+    },
+    "extract_dir": "Everyfin",
+    "pre_install": "New-Item -ItemType File -Path \"$dir\\managed\" -Force | Out-Null",
+    "shortcuts": [
+        [
+            "everyfin.exe",
+            "Everyfin"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/zackpollard/everyfin"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zackpollard/everyfin/releases/download/v$version/everyfin-$version-windows-x64.zip"
+            }
+        }
+    }
+}

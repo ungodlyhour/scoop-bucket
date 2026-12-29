@@ -5,7 +5,7 @@
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zackpollard/everyfin/releases/download/v0.9.0/everyfin-0.9.0-windows-x64.zip",
+            "url": "https://github.com/ungodlyhour/everyfin/releases/download/v0.9.0/everyfin-0.9.0-windows-x64.zip",
             "hash": "a0a46269b4b81ab9b356411c85f03df92535119939605e97c9caae56e1264ea7"
         }
     },
@@ -18,12 +18,12 @@
         ]
     ],
     "checkver": {
-        "github": "https://github.com/zackpollard/everyfin"
+        "github": "https://github.com/ungodlyhour/everyfin"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/zackpollard/everyfin/releases/download/v$version/everyfin-$version-windows-x64.zip"
+                "url": "https://github.com/ungodlyhour/everyfin/releases/download/v$version/everyfin-$version-windows-x64.zip"
             }
         }
     }

@@ -1,12 +1,12 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "Jellyfin client for films, series, live TV and music",
     "homepage": "https://everyfin.org/",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ungodlyhour/everyfin/releases/download/v0.15.0/everyfin-0.15.0-windows-x64.zip",
-            "hash": "a625684b3d52c151ba2039b544daa14fe3c8500e0d643fc5ed63a05031066b62"
+            "url": "https://github.com/ungodlyhour/everyfin/releases/download/v0.16.0/everyfin-0.16.0-windows-x64.zip",
+            "hash": "700ad3dc8556890de5b9ebc70ecfcc250d80d5e5a010b19df245a847139731ba"
         }
     },
     "extract_dir": "Everyfin",
